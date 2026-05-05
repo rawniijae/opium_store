@@ -1,6 +1,18 @@
 // Central product data — all prices in INR ₹
 export const products = [
   {
+    id: 'dripped-lucky-archive',
+    name: 'Dripped Lucky',
+    brand: 'OPIUM CUSTOM',
+    price: 0,
+    category: 'women',
+    image: '/images/product_dripped_lucky_new.png',
+    tags: ['girl', 'custom', 'dripped', 'lucky', 'priceless', 'archive'],
+    sizes: ['S', 'M', 'L'],
+    description: 'A one-of-one custom creation. This look is not for sale; it is part of the OPIUM archive.',
+    stock: 1,
+  },
+  {
     id: 'ch-graphic-tee',
     name: 'Graphic Oversized Tee',
     brand: 'Chrome Hearts',
@@ -122,8 +134,10 @@ export const products = [
   }
 ];
 
-export const formatPrice = (price) =>
-  `₹${price.toLocaleString('en-IN')}`
+export const formatPrice = (price) => {
+  if (price === 0) return 'PRICELESS'
+  return `₹${price.toLocaleString('en-IN')}`
+}
 
 export const getByCategory = (cat) =>
   cat === 'all' ? products : products.filter(p => p.category === cat || p.category === 'unisex')
