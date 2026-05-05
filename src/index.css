@@ -1,0 +1,60 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#050508;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden;min-height:100vh}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{font-family:inherit}
+
+/* Orbs */
+.orbs-container{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;width:600px;height:600px;border-radius:50%;filter:blur(120px);opacity:0.32;will-change:transform}
+.orb-violet{background:#9333EA;bottom:-100px;left:-100px;animation:oFloat1 10s ease-in-out infinite}
+.orb-purple{background:#7C3AED;top:30%;right:-150px;animation:oFloat2 8s ease-in-out infinite}
+.orb-midnight{background:#1E1B4B;top:-100px;right:10%;animation:oFloat3 12s ease-in-out infinite}
+.orb-rose{background:#BE185D;bottom:-50px;right:5%;animation:oFloat4 9s ease-in-out infinite}
+@keyframes oFloat1{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-40px) translateX(15px)}}
+@keyframes oFloat2{0%,100%{transform:translateY(0)}50%{transform:translateY(40px) translateX(-20px)}}
+@keyframes oFloat3{0%,100%{transform:translateY(0)}50%{transform:translateY(-30px) translateX(10px)}}
+@keyframes oFloat4{0%,100%{transform:translateY(0)}50%{transform:translateY(35px) translateX(-10px)}}
+
+.app{position:relative;z-index:1}
+
+/* Background Text Rendering */
+.bg-text-container {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  mix-blend-mode: overlay;
+  opacity: 0.15;
+}
+
+.bg-text-stroke {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25vw;
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+  white-space: nowrap;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  animation: bgTextFlow 40s linear infinite;
+  will-change: transform;
+}
+
+@keyframes bgTextFlow {
+  0% { transform: scale(1) rotate(-5deg); }
+  50% { transform: scale(1.1) rotate(0deg); }
+  100% { transform: scale(1) rotate(-5deg); }
+}
+
+.bg-elements {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}

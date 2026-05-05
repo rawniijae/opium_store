@@ -1,0 +1,30 @@
+.account-page { padding:100px 40px 80px; max-width:1100px; margin:0 auto; }
+.account-gate { padding:60px; text-align:center; border-radius:24px; }
+.account-gate h1 { font-family:'Space Grotesk',sans-serif; font-size:24px; margin-bottom:24px; }
+.account-header { display:flex; align-items:center; gap:20px; margin-bottom:48px; }
+.acc-avatar { width:64px; height:64px; border-radius:50%; background:rgba(147,51,234,0.3); border:1px solid rgba(147,51,234,0.5); display:flex; align-items:center; justify-content:center; font-family:'Space Grotesk',sans-serif; font-size:24px; font-weight:700; color:#fff; flex-shrink:0; }
+.acc-name { font-family:'Space Grotesk',sans-serif; font-size:28px; font-weight:700; margin:0 0 4px; }
+.acc-email { color:rgba(255,255,255,0.4); font-size:14px; margin:0; }
+.account-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.acc-card { padding:32px; border-radius:20px; }
+.acc-card-title { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.18em; color:rgba(255,255,255,0.4); margin-bottom:20px; }
+.acc-empty { color:rgba(255,255,255,0.5); font-size:14px; }
+.acc-link { color:#9333ea; text-decoration:none; }
+.acc-cart-item { display:flex; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid rgba(255,255,255,0.06); }
+.acc-cart-img { width:48px; height:48px; object-fit:cover; border-radius:10px; }
+.acc-cart-info { flex:1; }
+.acc-cart-name { font-family:'Space Grotesk',sans-serif; font-size:14px; margin:0 0 3px; }
+.acc-cart-meta { font-size:12px; color:rgba(255,255,255,0.4); margin:0; }
+.acc-cart-price { font-family:'Space Grotesk',sans-serif; font-size:14px; color:rgba(255,255,255,0.8); white-space:nowrap; }
+.acc-cart-total { display:flex; justify-content:space-between; padding:14px 0; font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; border-top:1px solid rgba(255,255,255,0.1); margin-top:4px; }
+.acc-btn { display:inline-block; margin-top:16px; font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.15em; background:#9333ea; color:#fff; padding:12px 28px; border-radius:100px; text-decoration:none; border:none; cursor:pointer; transition:all .3s; }
+.acc-btn:hover { background:#7c3aed; }
+.acc-btn-sm { padding:10px 22px; font-size:11px; }
+.acc-settings { display:flex; flex-direction:column; gap:0; }
+.acc-setting-row { display:flex; justify-content:space-between; align-items:center; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); }
+.acc-setting-label { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.05em; color:rgba(255,255,255,0.4); }
+.acc-setting-val { font-family:'Space Grotesk',sans-serif; font-size:13px; color:rgba(255,255,255,0.8); }
+.acc-badge { font-family:'Space Grotesk',sans-serif; font-size:11px; background:rgba(147,51,234,0.2); border:1px solid rgba(147,51,234,0.4); color:#c084fc; padding:4px 12px; border-radius:100px; }
+.acc-logout-btn { margin-top:20px; width:100%; background:rgba(190,24,93,0.15); border:1px solid rgba(190,24,93,0.3); color:rgba(190,24,93,0.9); font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.15em; padding:12px; border-radius:12px; cursor:pointer; transition:all .3s; }
+.acc-logout-btn:hover { background:rgba(190,24,93,0.25); }
+@media(max-width:768px) { .account-page{padding:90px 20px 60px} .account-grid{grid-template-columns:1fr} }
