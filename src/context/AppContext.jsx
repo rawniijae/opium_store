@@ -97,7 +97,6 @@ export function AuthProvider({ children }) {
         currency: 'INR'
       })
 
-      setUser({ ...res.user, displayName: name })
       return res.user
     } catch (error) {
       throw error

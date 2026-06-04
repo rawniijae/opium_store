@@ -28,7 +28,7 @@ export default function Home() {
     return () => obs.disconnect()
   }, [])
 
-  const featuredProducts = products.slice(0, 6)
+  const featuredProducts = products.slice(0, 11)
 
   return (
     <main className="home">
@@ -78,7 +78,7 @@ export default function Home() {
       <section className="drops-section" id="drops" aria-labelledby="dropsTitle">
         <div className="drops-header scroll-reveal">
           <h2 className="drops-title" id="dropsTitle">NEW DROPS</h2>
-          <p className="drops-sub">Chrome Hearts · Prada · Balenciaga — Exclusive Releases</p>
+          <p className="drops-sub">Chrome Hearts · Prada · Balenciaga · OPIUM Exclusives</p>
         </div>
         <div className="products-grid">
           {featuredProducts.map((p, i) => <ProductCard key={p.id} product={p} index={i} />)}

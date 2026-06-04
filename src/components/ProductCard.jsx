@@ -21,7 +21,6 @@ export default function ProductCard({ product, index = 0 }) {
           </span>
         </div>
         {product.soldOut && <div className="pc-sold-overlay" />}
-        {isPriceless && <div className="pc-priceless-badge">ARCHIVE</div>}
         {!product.soldOut && !isPriceless && product.stock <= 3 && <span className="pc-low-stock">Only {product.stock} left</span>}
       </div>
       <div className="pc-info">
